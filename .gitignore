@@ -1,0 +1,17 @@
+﻿# Arduino and ESP32 build artifacts
+*.bin
+*.elf
+*.hex
+*.eep
+*.map
+*.sym
+*.pio
+.build
+libdeps
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup folder outside repo
+../AutomatedTreeFirmware_backup/
